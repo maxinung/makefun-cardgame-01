@@ -1,0 +1,30 @@
+/* Lanternfall page shell: a calm dusk backdrop so the canvas table glows. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(1100px 620px at 50% 18%, #2e6f8e 0%, #173f5c 46%, #0b2238 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f3e5c3;
+}
+#stage { width: min(1280px, 100vw); padding: 10px 10px 4px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(2, 12, 24, 0.65), 0 0 0 3px rgba(232, 197, 120, 0.35);
+  cursor: pointer;
+  background: #79c7d8;
+}
+#hint {
+  margin: 8px 4px 10px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: rgba(243, 229, 195, 0.82);
+}
